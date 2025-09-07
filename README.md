@@ -1,29 +1,134 @@
-# MiniApp-Auza
+# 🚀 MiniApp Auza - Telegram Mini App
 
-This template should help get you started developing with Vue 3 in Vite.
+Современное Vue 3 приложение для Telegram с тёмным дизайном и интуитивным интерфейсом.
 
-## Recommended IDE Setup
+![Vue.js](https://img.shields.io/badge/Vue.js-3.5.18-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7.0.6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## ✨ Особенности
 
-## Customize configuration
+- 🎨 **Современный тёмный дизайн** с градиентами и анимациями
+- 📱 **Адаптивный интерфейс** оптимизированный для мобильных устройств
+- ⚡ **Быстрая навигация** с Vue Router
+- 🎯 **Простой функционал** - создание заявок и задавание вопросов
+- 🔧 **Чистый код** на Vue 3 Composition API
+- 🎭 **Плавные анимации** и hover-эффекты
+- 📦 **Минимальные зависимости** - только необходимые пакеты
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🛠 Технологии
 
-## Project Setup
+- **Vue 3** - Composition API
+- **Vue Router 4** - маршрутизация
+- **Vite** - сборщик
+- **Чистый CSS** - без UI-библиотек
+- **Telegram WebApp API** - интеграция с Telegram
 
-```sh
+## 🚀 Быстрый старт
+
+### Установка зависимостей
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### Запуск в режиме разработки
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+### Сборка для продакшена
 
-```sh
+```bash
 npm run build
 ```
+
+### Предварительный просмотр сборки
+
+```bash
+npm run preview
+```
+
+## 📱 Функционал
+
+### 🏠 Главный экран
+
+- Две основные кнопки: "Создать заявку" и "Задать вопрос"
+- Современный дизайн с градиентными кнопками
+- Плавные анимации при наведении
+
+### 📝 Создание заявки
+
+- Форма с полями:
+  - **Цель** - описание цели заявки
+  - **Срок** - срок выполнения
+  - **Бюджет** - бюджет проекта
+  - **Контакт** - контактные данные
+- Валидация полей в реальном времени
+- Красивые поля ввода с фокус-эффектами
+
+### ❓ Задать вопрос
+
+- Большое текстовое поле для вопроса
+- Адаптивная высота textarea
+- Стильное оформление
+
+### 📋 Результат
+
+- Карточка с отображением введённых данных
+- Анимированная полоса сверху
+- Кнопка возврата в главное меню
+- Элегантное оформление результатов
+
+## 🎨 Дизайн
+
+### Цветовая палитра
+
+- **Фон**: Градиент от `#121212` до `#1a1a1a`
+- **Карточки**: `#1E1E1E` с объёмными тенями
+- **Акцент**: `#4CAF50` (зелёный) с градиентами
+- **Текст**: Белый `#FFFFFF` и серый `#B0B0B0`
+
+### Эффекты
+
+- ✨ Shimmer-эффект на кнопках
+- 🎭 3D-эффекты при наведении
+- 🌊 Плавные переходы (cubic-bezier)
+- 📱 Адаптивные размеры для мобильных
+
+## 📁 Структура проекта
+
+```
+src/
+├── components/          # Vue компоненты
+│   ├── FormRequest.vue  # Форма заявки
+│   ├── FormQuestion.vue # Форма вопроса
+│   └── ResultCard.vue   # Карточка результата
+├── views/              # Страницы приложения
+│   ├── HomeView.vue    # Главная страница
+│   ├── RequestView.vue # Страница заявки
+│   ├── QuestionView.vue# Страница вопроса
+│   └── ResultView.vue  # Страница результата
+├── router/             # Настройка маршрутов
+│   └── index.js
+├── assets/             # Статические ресурсы
+│   └── main.css        # Основные стили
+├── App.vue             # Корневой компонент
+└── main.js             # Точка входа
+```
+
+## 📱 Мобильная адаптация
+
+- Максимальная ширина контента: 400px
+- Адаптивные отступы и размеры
+- Оптимизированные кнопки для касания
+- Плавная прокрутка и навигация
+
+---
+
+<div align="center">
+  <p>Создано с ❤️ для Telegram Mini Apps</p>
+  <p>⭐ Поставьте звезду, если проект вам понравился!</p>
+</div>
